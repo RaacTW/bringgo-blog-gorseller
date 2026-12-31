@@ -39,7 +39,7 @@ text{font-family:Arial,Helvetica,sans-serif}
 <line class="ln" x1="22" y1="226" x2="698" y2="226"/>
 <rect class="row2" x="22" y="226" width="676" height="34"/>
 <text class="td" x="32" y="247" font-size="12">IVA de importación</text>
-<text class="td" x="224" y="247" font-size="12">Siempre</text>
+<text class="td" x="224" y="247" font-size="12">Con pedimento</text>
 <text class="tdb" x="514" y="247" font-size="12">16% en aduana</text>
 <line class="ln" x1="22" y1="260" x2="698" y2="260"/>
 <rect class="row" x="22" y="260" width="676" height="34"/>

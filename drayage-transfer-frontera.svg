@@ -33,13 +33,13 @@ text{font-family:Arial,Helvetica,sans-serif}
 <text class="tdb" x="690" y="179" font-size="12"></text>
 <line class="ln" x1="22" y1="192" x2="698" y2="192"/>
 <rect class="row" x="22" y="192" width="676" height="34"/>
-<text class="td" x="32" y="213" font-size="12">Luego</text>
-<text class="td" x="160" y="213" font-size="12">El tractocamión de transfer cruza el remolque al lado mexicano</text>
+<text class="td" x="32" y="213" font-size="12">Antes de cruzar</text>
+<text class="td" x="160" y="213" font-size="12">El pedimento queda validado y pagado</text>
 <text class="tdb" x="690" y="213" font-size="12"></text>
 <line class="ln" x1="22" y1="226" x2="698" y2="226"/>
 <rect class="row2" x="22" y="226" width="676" height="34"/>
-<text class="td" x="32" y="247" font-size="12">Ahí</text>
-<text class="td" x="160" y="247" font-size="12">Libera el pedimento pagando arancel e IVA</text>
+<text class="td" x="32" y="247" font-size="12">En la aduana</text>
+<text class="td" x="160" y="247" font-size="12">El tractocamión de transfer presenta el remolque</text>
 <text class="tdb" x="690" y="247" font-size="12"></text>
 <line class="ln" x1="22" y1="260" x2="698" y2="260"/>
 <rect class="row" x="22" y="260" width="676" height="34"/>

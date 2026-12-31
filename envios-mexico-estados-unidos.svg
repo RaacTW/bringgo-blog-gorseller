@@ -24,7 +24,7 @@ text{font-family:Arial,Helvetica,sans-serif}
 <text class="th" x="500" y="104" font-size="12">Riesgo si falta</text>
 <rect class="row" x="22" y="124" width="676" height="34"/>
 <text class="tdb" x="32" y="145" font-size="12">Importador registrado</text>
-<text class="td" x="230" y="145" font-size="12">Presencia y fianza en EE.UU.</text>
+<text class="td" x="230" y="145" font-size="12">Agente residente y fianza</text>
 <text class="td" x="500" y="145" font-size="12">No puede entrar</text>
 <line class="ln" x1="22" y1="158" x2="698" y2="158"/>
 <rect class="row2" x="22" y="158" width="676" height="34"/>

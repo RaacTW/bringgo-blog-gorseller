@@ -24,7 +24,7 @@ text{font-family:Arial,Helvetica,sans-serif}
 <text class="th" x="484" y="104" font-size="12">¿Escala?</text>
 <rect class="row" x="22" y="124" width="676" height="34"/>
 <text class="td" x="32" y="145" font-size="12">Arancel</text>
-<text class="td" x="172" y="145" font-size="12">Según la fracción, a 10 dígitos</text>
+<text class="td" x="172" y="145" font-size="12">Según la fracción y el origen</text>
 <text class="tdb" x="484" y="145" font-size="12">Sí, proporcional al valor</text>
 <line class="ln" x1="22" y1="158" x2="698" y2="158"/>
 <rect class="row2" x="22" y="158" width="676" height="34"/>
