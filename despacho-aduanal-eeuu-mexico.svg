@@ -40,7 +40,7 @@ text{font-family:Arial,Helvetica,sans-serif}
 <rect class="row2" x="22" y="226" width="676" height="34"/>
 <text class="tdb" x="32" y="247" font-size="12">Semáforo fiscal</text>
 <text class="td" x="200" y="247" font-size="12">Verde libera, rojo revisa</text>
-<text class="td" x="466" y="247" font-size="12">Rojo suma 1 a 2 días</text>
+<text class="td" x="466" y="247" font-size="12">Rojo suma tiempo</text>
 <line class="ln" x1="22" y1="260" x2="698" y2="260"/>
 <rect class="row" x="22" y="260" width="676" height="34"/>
 <text class="tdb" x="32" y="281" font-size="12">Reconocimiento</text>

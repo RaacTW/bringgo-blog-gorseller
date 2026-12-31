@@ -35,7 +35,7 @@ text{font-family:Arial,Helvetica,sans-serif}
 <rect class="row" x="22" y="192" width="676" height="34"/>
 <text class="tdb" x="32" y="213" font-size="12">Son mil</text>
 <text class="td" x="198" y="213" font-size="12">Yurt içi teslimat</text>
-<text class="td" x="458" y="213" font-size="12">Şehir içi 1 ila 2 gün</text>
+<text class="td" x="458" y="213" font-size="12">Sınır geçmeden teslim</text>
 <line class="ln" x1="22" y1="226" x2="698" y2="226"/>
 <rect class="row2" x="22" y="226" width="676" height="34"/>
 <text class="tdb" x="32" y="247" font-size="12">İade</text>
@@ -45,6 +45,6 @@ text{font-family:Arial,Helvetica,sans-serif}
 <rect class="row" x="22" y="260" width="676" height="34"/>
 <text class="tdb" x="32" y="281" font-size="12">Konum</text>
 <text class="td" x="198" y="281" font-size="12">Laredo&#x27;ya yakın</text>
-<text class="td" x="458" y="281" font-size="12">1 ila 2 günde besleme</text>
+<text class="td" x="458" y="281" font-size="12">Karayoluyla besleme</text>
 <text class="ts" x="28" y="320" font-size="10">BringGo Ship · bringgoship.com</text>
 </svg>

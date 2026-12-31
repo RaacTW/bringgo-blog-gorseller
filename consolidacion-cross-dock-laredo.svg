@@ -21,30 +21,30 @@ text{font-family:Arial,Helvetica,sans-serif}
 <rect class="hdr" x="22" y="104" width="676" height="20"/>
 <text class="th" x="32" y="104" font-size="12">Técnica</text>
 <text class="th" x="188" y="104" font-size="12">Qué hace</text>
-<text class="th" x="462" y="104" font-size="12">Ahorra</text>
+<text class="th" x="479" y="104" font-size="12">Ahorra</text>
 <rect class="row" x="22" y="124" width="676" height="34"/>
 <text class="td" x="32" y="145" font-size="12">Consolidación</text>
 <text class="td" x="188" y="145" font-size="12">Varios proveedores, una importación</text>
-<text class="tdb" x="462" y="145" font-size="12">Costo por unidad</text>
+<text class="tdb" x="479" y="145" font-size="12">Costo por unidad</text>
 <line class="ln" x1="22" y1="158" x2="698" y2="158"/>
 <rect class="row2" x="22" y="158" width="676" height="34"/>
 <text class="td" x="32" y="179" font-size="12">Cross-dock</text>
 <text class="td" x="188" y="179" font-size="12">De un camión a otro, sin almacenar</text>
-<text class="tdb" x="462" y="179" font-size="12">Tiempo y almacenaje</text>
+<text class="tdb" x="479" y="179" font-size="12">Tiempo y almacenaje</text>
 <line class="ln" x1="22" y1="192" x2="698" y2="192"/>
 <rect class="row" x="22" y="192" width="676" height="34"/>
 <text class="td" x="32" y="213" font-size="12">Combinadas</text>
 <text class="td" x="188" y="213" font-size="12">Consolidar y luego fluir</text>
-<text class="tdb" x="462" y="213" font-size="12">Costo y tiempo</text>
+<text class="tdb" x="479" y="213" font-size="12">Costo y tiempo</text>
 <line class="ln" x1="22" y1="226" x2="698" y2="226"/>
 <rect class="row2" x="22" y="226" width="676" height="34"/>
 <text class="td" x="32" y="247" font-size="12">Despacho</text>
 <text class="td" x="188" y="247" font-size="12">Un solo pedimento</text>
-<text class="tdb" x="462" y="247" font-size="12">Menos gasto y error</text>
+<text class="tdb" x="479" y="247" font-size="12">Menos gasto y error</text>
 <line class="ln" x1="22" y1="260" x2="698" y2="260"/>
 <rect class="row" x="22" y="260" width="676" height="34"/>
 <text class="td" x="32" y="281" font-size="12">Origen EE.UU.</text>
 <text class="td" x="188" y="281" font-size="12">Sin arancel bajo T-MEC</text>
-<text class="tdb" x="462" y="281" font-size="12">Costo fiscal más bajo</text>
+<text class="tdb" x="479" y="281" font-size="12">Costo fiscal más bajo</text>
 <text class="ts" x="28" y="320" font-size="10">BringGo Ship · bringgoship.com</text>
 </svg>

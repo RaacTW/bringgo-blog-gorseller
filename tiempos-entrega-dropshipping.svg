@@ -24,17 +24,17 @@ text{font-family:Arial,Helvetica,sans-serif}
 <text class="th" x="506" y="104" font-size="12">Nota</text>
 <rect class="row" x="22" y="124" width="676" height="34"/>
 <text class="td" x="32" y="145" font-size="12">Paquete desde el extranjero</text>
-<text class="tdb" x="284" y="145" font-size="12">Una semana o más</text>
+<text class="tdb" x="284" y="145" font-size="12">Cruza en cada pedido</text>
 <text class="td" x="506" y="145" font-size="12">Aduana por paquete</text>
 <line class="ln" x1="22" y1="158" x2="698" y2="158"/>
 <rect class="row2" x="22" y="158" width="676" height="34"/>
 <text class="td" x="32" y="179" font-size="12">Stock dentro de México</text>
-<text class="tdb" x="284" y="179" font-size="12">1 a 2 días urbano</text>
+<text class="tdb" x="284" y="179" font-size="12">Solo tramo nacional</text>
 <text class="td" x="506" y="179" font-size="12">Entrega nacional</text>
 <line class="ln" x1="22" y1="192" x2="698" y2="192"/>
 <rect class="row" x="22" y="192" width="676" height="34"/>
 <text class="td" x="32" y="213" font-size="12">Reabastecer desde frontera</text>
-<text class="tdb" x="284" y="213" font-size="12">Laredo a Monterrey, 1 a 2</text>
+<text class="tdb" x="284" y="213" font-size="12">Laredo a Monterrey</text>
 <text class="td" x="506" y="213" font-size="12">Mantiene stock</text>
 <line class="ln" x1="22" y1="226" x2="698" y2="226"/>
 <rect class="row2" x="22" y="226" width="676" height="34"/>

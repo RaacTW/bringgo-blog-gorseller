@@ -40,7 +40,7 @@ text{font-family:Arial,Helvetica,sans-serif}
 <rect class="row2" x="22" y="226" width="676" height="34"/>
 <text class="td" x="32" y="247" font-size="12">Replenishment</text>
 <text class="tdb" x="230" y="247" font-size="12">Yes</text>
-<text class="td" x="334" y="247" font-size="12">1 to 2 business days, small Mexican pool</text>
+<text class="td" x="334" y="247" font-size="12">By truck, small Mexican pool</text>
 <line class="ln" x1="22" y1="260" x2="698" y2="260"/>
 <rect class="row" x="22" y="260" width="676" height="34"/>
 <text class="td" x="32" y="281" font-size="12">Returns</text>
