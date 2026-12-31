@@ -41,7 +41,7 @@ text{font-family:Arial,Helvetica,sans-serif}
 
 <rect x="376" y="158" width="300" height="150" rx="10" class="tl"/>
 <text x="392" y="182" font-size="13" class="tv">NUMUNE</text>
-<text x="392" y="204" font-size="11" class="tl2">Gümrük kıymeti doğmaz, vergi ödenmez.</text>
+<text x="392" y="204" font-size="11" class="tl2">Gümrük vergisi yok; beyan başına 479 peso DTA.</text>
 <text x="392" y="226" font-size="11" class="tl2">Dört şart:</text>
 <text x="392" y="246" font-size="11" class="ts">Kesilmiş, delinmiş ya da kalıcı işaretli</text>
 <text x="392" y="264" font-size="11" class="ts">Birim değer bir doları geçmiyor</text>
@@ -53,7 +53,7 @@ text{font-family:Arial,Helvetica,sans-serif}
 <text x="60" y="357" font-size="11" class="ts">Bileşimi ancak analizle belirlenebilen ürün numune sınıfında değerlendirilmez</text>
 
 <rect x="44" y="372" width="632" height="34" rx="8" class="pill"/>
-<text x="60" y="393" font-size="12" class="tv">Türk satıcı notu: 50 dolar muafiyeti Türkiye menşeli üründe işlemez, o kademe ABD ve Kanada menşeine aittir</text>
+<text x="60" y="393" font-size="12" class="tv">50 dolar muafiyeti yalnızca ABD ya da Kanada&#x27;dan gelen kurye gönderisinde vardır</text>
 
-<text x="44" y="428" font-size="10" class="tf">19 Ağustos 2026 itibarıyla geçerli. BringGo Ship · ABD-Meksika sınır ötesi lojistik</text>
+<text x="44" y="428" font-size="10" class="tf">31 Aralık 2026&#x27;da kontrol edildi. BringGo Ship, ABD-Meksika sınır ötesi lojistik</text>
 </svg>
