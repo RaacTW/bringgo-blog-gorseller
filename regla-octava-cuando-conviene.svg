@@ -46,7 +46,7 @@ text{font-family:Arial,Helvetica,sans-serif}
 <rect x="44" y="276" width="310" height="76" rx="9" class="tl"/>
 <text x="60" y="298" font-size="12" class="tv">CONVIENE cuando</text>
 <text x="60" y="318" font-size="11" class="tl2">fabrica en México, el sector está en el decreto,</text>
-<text x="60" y="336" font-size="11" class="tl2">y los insumos pagarían arancel por separado</text>
+<text x="60" y="336" font-size="11" class="tl2">paga arancel y no hay producción nacional</text>
 
 <rect x="366" y="276" width="310" height="76" rx="9" class="rd"/>
 <text x="382" y="298" font-size="12" class="trd">NO CONVIENE cuando</text>
@@ -54,7 +54,7 @@ text{font-family:Arial,Helvetica,sans-serif}
 <text x="382" y="336" font-size="11" class="tl2">o el arancel ya es cero por el T-MEC</text>
 
 <rect x="44" y="362" width="632" height="34" rx="8" class="am"/>
-<text x="60" y="383" font-size="12" class="tam">Requisito de empresa: PROSEC del sector, y Programa IMMEX en importación temporal. Se tramita como permiso previo.</text>
+<text x="60" y="383" font-size="12" class="tam">Requisito: PROSEC del sector, e IMMEX en importación temporal. Es un permiso previo.</text>
 
-<text x="44" y="418" font-size="10" class="tf">Marco vigente en agosto de 2026. BringGo Ship · logística transfronteriza EEUU-México</text>
+<text x="44" y="418" font-size="10" class="tf">Marco vigente en enero de 2027. BringGo Ship · logística transfronteriza EEUU-México</text>
 </svg>
