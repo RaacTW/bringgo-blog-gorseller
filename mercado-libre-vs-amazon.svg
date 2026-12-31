@@ -38,9 +38,9 @@ text{font-family:Arial,Helvetica,sans-serif}
 <text class="td" x="430" y="213" font-size="12">FBA Mexico</text>
 <line class="ln" x1="22" y1="226" x2="698" y2="226"/>
 <rect class="row2" x="22" y="226" width="676" height="34"/>
-<text class="td" x="32" y="247" font-size="12">Accepts foreign stock</text>
-<text class="td" x="218" y="247" font-size="12">No, import first</text>
-<text class="td" x="430" y="247" font-size="12">No, import first</text>
+<text class="td" x="32" y="247" font-size="12">Sells from US stock</text>
+<text class="td" x="218" y="247" font-size="12">Yes, its Texas warehouse</text>
+<text class="td" x="430" y="247" font-size="12">Yes, US FBA stock</text>
 <line class="ln" x1="22" y1="260" x2="698" y2="260"/>
 <rect class="row" x="22" y="260" width="676" height="34"/>
 <text class="td" x="32" y="281" font-size="12">Rewards local stock</text>

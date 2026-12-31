@@ -30,7 +30,7 @@ text{font-family:Arial,Helvetica,sans-serif}
 <rect class="row2" x="22" y="158" width="676" height="34"/>
 <text class="tdb" x="32" y="179" font-size="12">Gümrük müşaviri</text>
 <text class="td" x="254" y="179" font-size="12">Gerekmez</text>
-<text class="td" x="486" y="179" font-size="12">Zorunlu</text>
+<text class="td" x="486" y="179" font-size="12">Gerekir (ya da yetkili temsilci)</text>
 <line class="ln" x1="22" y1="192" x2="698" y2="192"/>
 <rect class="row" x="22" y="192" width="676" height="34"/>
 <text class="tdb" x="32" y="213" font-size="12">İthalatçı kaydı</text>
@@ -39,8 +39,8 @@ text{font-family:Arial,Helvetica,sans-serif}
 <line class="ln" x1="22" y1="226" x2="698" y2="226"/>
 <rect class="row2" x="22" y="226" width="676" height="34"/>
 <text class="tdb" x="32" y="247" font-size="12">NOM-004 etiketi</text>
-<text class="td" x="254" y="247" font-size="12">Gerekir</text>
-<text class="td" x="486" y="247" font-size="12">Gerekir</text>
+<text class="td" x="254" y="247" font-size="12">Satışta gerekir</text>
+<text class="td" x="486" y="247" font-size="12">Girişte gerekir</text>
 <line class="ln" x1="22" y1="260" x2="698" y2="260"/>
 <rect class="row" x="22" y="260" width="676" height="34"/>
 <text class="tdb" x="32" y="281" font-size="12">Uygun olduğu durum</text>
