@@ -33,13 +33,13 @@ text{font-family:Arial,Helvetica,sans-serif}
 <text class="td" x="32" y="179" font-size="12">No ASN</text>
 <text class="tdb" x="236" y="179" font-size="12">1</text>
 <text class="td" x="334" y="179" font-size="12">13</text>
-<text class="td" x="458" y="179" font-size="12">3 to 4 times unload labor</text>
+<text class="td" x="458" y="179" font-size="12">Extra unload labor</text>
 <line class="ln" x1="22" y1="192" x2="698" y2="192"/>
 <rect class="row" x="22" y="192" width="676" height="34"/>
 <text class="td" x="32" y="213" font-size="12">Label wrong, file exists</text>
 <text class="tdb" x="236" y="213" font-size="12">0 to 1</text>
 <text class="td" x="334" y="213" font-size="12">0 to 13</text>
-<text class="td" x="458" y="213" font-size="12">Rework, 1 hour per 100</text>
+<text class="td" x="458" y="213" font-size="12">Rework</text>
 <line class="ln" x1="22" y1="226" x2="698" y2="226"/>
 <rect class="row2" x="22" y="226" width="676" height="34"/>
 <text class="td" x="32" y="247" font-size="12">Label wrong, no file</text>

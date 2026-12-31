@@ -11,7 +11,7 @@ text{font-family:Arial,Helvetica,sans-serif}
 <rect x="24" y="56" width="672" height="34" rx="6" class="row"/>
 <text x="40" y="78" class="tl" font-size="12">Diferir arancel de entrada</text><text x="300" y="78" class="ts" font-size="12">importas de tercer país</text><text x="520" y="78" class="ts" font-size="12">origen estadounidense</text>
 <rect x="24" y="94" width="672" height="34" rx="6" class="mut"/>
-<text x="40" y="116" class="tl" font-size="12">Eliminarlo al reexportar</text><text x="300" y="116" class="ts" font-size="12">toda la carga va a México</text><text x="520" y="116" class="ts" font-size="12">también vendes en EEUU</text>
+<text x="40" y="116" class="tl" font-size="12">Eliminarlo al reexportar</text><text x="300" y="116" class="ts" font-size="12">sale en la misma condición</text><text x="520" y="116" class="ts" font-size="12">también vendes en EEUU</text>
 <rect x="24" y="132" width="672" height="34" rx="6" class="row"/>
 <text x="40" y="154" class="tl" font-size="12">Consolidar y dividir</text><text x="300" y="154" class="ts" font-size="12">recibes contenedor completo</text><text x="520" y="154" class="ts" font-size="12">envíos pequeños frecuentes</text>
 <rect x="24" y="170" width="672" height="34" rx="6" class="mut"/>

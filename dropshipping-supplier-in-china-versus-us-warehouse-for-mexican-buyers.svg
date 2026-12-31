@@ -21,24 +21,24 @@ text{font-family:Arial,Helvetica,sans-serif}
 <rect class="hdr" x="22" y="104" width="676" height="20"/>
 <text class="th" x="32" y="104" font-size="12">Model</text>
 <text class="th" x="284" y="104" font-size="12">Origin</text>
-<text class="th" x="392" y="104" font-size="12">Low value regime</text>
-<text class="th" x="550" y="104" font-size="12">Duty on entries</text>
+<text class="th" x="392" y="104" font-size="12">Courier rate</text>
+<text class="th" x="550" y="104" font-size="12">Duty on a bulk import</text>
 <rect class="row" x="22" y="124" width="676" height="34"/>
 <text class="td" x="32" y="145" font-size="12">Direct from China</text>
 <text class="td" x="284" y="145" font-size="12">Chinese</text>
-<text class="td" x="392" y="145" font-size="12">Not available</text>
+<text class="td" x="392" y="145" font-size="12">33.5 percent</text>
 <text class="tdb" x="550" y="145" font-size="12">Per tariff code</text>
 <line class="ln" x1="22" y1="158" x2="698" y2="158"/>
 <rect class="row2" x="22" y="158" width="676" height="34"/>
 <text class="td" x="32" y="179" font-size="12">US warehouse, Chinese goods</text>
 <text class="td" x="284" y="179" font-size="12">Chinese</text>
-<text class="td" x="392" y="179" font-size="12">Not available</text>
+<text class="td" x="392" y="179" font-size="12">0, 17 or 19 percent</text>
 <text class="tdb" x="550" y="179" font-size="12">Per tariff code</text>
 <line class="ln" x1="22" y1="192" x2="698" y2="192"/>
 <rect class="row" x="22" y="192" width="676" height="34"/>
 <text class="td" x="32" y="213" font-size="12">US warehouse, US made goods</text>
 <text class="td" x="284" y="213" font-size="12">US</text>
-<text class="td" x="392" y="213" font-size="12">Available</text>
-<text class="tdb" x="550" y="213" font-size="12">0 percent, most lines</text>
+<text class="td" x="392" y="213" font-size="12">0, 17 or 19 percent</text>
+<text class="tdb" x="550" y="213" font-size="12">0% if USMCA origin</text>
 <text class="ts" x="28" y="252" font-size="10">BringGo Ship · bringgoship.com</text>
 </svg>
